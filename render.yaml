@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: psychology-bot
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python psychology_bot.py"
